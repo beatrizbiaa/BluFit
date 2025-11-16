@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GET - Cadastrados</title>
+  <link rel="stylesheet" href="get.css">
+</head>
+<body>
+  <div class="overlay"></div>
+  
+  <header>
+    <div class="logo">
+      <img src="img/bluefitsuacademia.png" alt="BluFit Logo">
+    </div>
+  </header>
+
+  <main>
+    <div class="tabela-container">
+      <h1>Área Administrativa - Cadastrados</h1>
+      <p class="descricao">Acesso restrito a administradores e pessoal autorizado.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Idade</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-corpo">
+          <!-- Linhas geradas pelo get.js -->
+        </tbody>
+      </table>
+
+      <button onclick="carregarDados()">Atualizar Lista</button>
+      <div class="links">
+    <a href="login.html">Voltar para a página Login</a>
+    </div>
+    </div>
+
+    
+  </main>
+
+  <script src="get.js"></script>
+</body>
+</html>

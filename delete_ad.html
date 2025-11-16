@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DELETE - Remover Registro</title>
+    <link rel="stylesheet" href="delete.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    
+    <header>
+        <div class="logo">
+            <img src="img/bluefitsuacademia.png" alt="BluFit Logo">
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h1>Área Administrativa - Deletar Registro</h1>
+            <p class="descricao">Acesso restrito a administradores e pessoal autorizado.</p>
+
+            <form>
+                <label for="identificador">ID</label>
+                <input type="text" id="identificador" placeholder="Digite o ID a ser deletado">
+
+                <button type="button" class="deletar" onclick="deletarDados()">Deletar</button>
+                
+                <div class="links">
+                <a href="login.html">Voltar para a página Login</a>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <script src="delete.js"></script>
+</body>
+</html>

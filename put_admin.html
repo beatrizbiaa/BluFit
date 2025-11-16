@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUT - Atualizar Dados</title>
+    <link rel="stylesheet" href="put.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    
+    <header>
+        <div class="logo">
+            <img src="img/bluefitsuacademia.png" alt="BluFit Logo">
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h1>Área Administrativa - Atualizar Dados</h1>
+            <p class="descricao">Acesso restrito a administradores e pessoal autorizado.</p>
+
+            <form>
+                <label for="identificador">ID</label>
+                <input type="text" id="identificador" placeholder="Digite o ID para buscar">
+
+                <label for="nomeAtualizar">Nome</label>
+                <input type="text" id="nomeAtualizar" placeholder="Digite o novo nome">
+
+                <label for="idadeAtualizar">Idade</label>
+                <input type="number" id="idadeAtualizar" placeholder="Digite a nova idade">
+
+                <div class="botoes">
+                    <button type="button" class="buscar" onclick="buscarDados()">Buscar</button>
+                    <button type="button" class="atualizar" onclick="atualizarDados()">Atualizar</button>
+
+
+                </div>
+
+                 <div class="links">
+                <a href="login.html">Voltar para a página Login</a>
+                </div>
+                
+            </form>
+        </div>
+    </main>
+
+    <script src="put.js"></script>
+</body>
+</html>
